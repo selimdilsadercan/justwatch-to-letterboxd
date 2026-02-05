@@ -1,6 +1,6 @@
 import re
 
-file_path = r'c:\Users\Lenovo\Desktop\Yeni klasör\justwatch.html'
+file_path = 'justwatch.html'
 
 try:
     with open(file_path, 'r', encoding='utf-8') as f:

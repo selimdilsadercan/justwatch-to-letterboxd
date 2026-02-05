@@ -4,8 +4,8 @@ import html
 import os
 
 # Ayarlar
-input_file = r'c:\Users\Lenovo\Desktop\Yeni klasör\justwatch.html'
-output_csv = r'c:\Users\Lenovo\Desktop\Yeni klasör\letterboxd_import.csv'
+input_file = 'justwatch.html'
+output_csv = 'letterboxd_import.csv'
 
 def convert_to_csv():
     if not os.path.exists(input_file):
